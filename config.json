@@ -1,0 +1,210 @@
+{
+  "folderStructure": {
+    "resources": "./resources/",
+    "data": "./data/",
+    "packets": "./packets/",
+    "scripts": "resources:Scripts/",
+    "plugins": "./plugins/",
+    "cache": "./cache/"
+  },
+  "databaseInfo": {
+    "server": {
+      "connectionUri": "mongodb://127.0.0.1:27373",
+      "collection": "astaps73"
+    },
+    "game": {
+      "connectionUri": "mongodb://127.0.0.1:27373",
+      "collection": "astaps73"
+    }
+  },
+  "language": {
+    "fallback": "en_US",
+    "language": "en_US",
+    "document": "EN"
+  },
+  "account": {
+    "autoCreate": true,
+    "EXPERIMENTAL_RealPassword": false,
+    "useIntegrationPassword": true,
+    "defaultPermissions": [],
+    "maxPlayer": -1
+  },
+  "server": {
+    "runMode": "HYBRID",
+    "http": {
+      "bindAddress": "127.0.0.1",
+      "accessAddress": "127.0.0.1",
+      "bindPort": 8088,
+      "accessPort": 0,
+      "startImmediately": false,
+      "encryption": {
+        "useInRouting": false,
+        "useEncryption": false
+      },
+      "webConsole": {
+        "enabled": false
+      },
+      "policies": {
+        "cors": {
+          "allowedOrigins": [],
+          "enabled": false
+        }
+      }
+    },
+    "game": {
+      "bindAddress": "127.0.0.1",
+      "accessAddress": "127.0.0.1",
+      "bindPort": 22101,
+      "accessPort": 0,
+      "enableConsole": true,
+      "enableScriptInBigWorld": true,
+      "gameOptions": {
+        "inventoryLimits": {
+          "weapons": 2000,
+          "relics": 2000,
+          "materials": 2000,
+          "furniture": 2000,
+          "all": 30000
+        },
+        "avatarLimits": {
+          "singlePlayerTeam": 4,
+          "multiplayerTeam": 4
+        },
+        "sceneEntityLimit": 1000,
+        "isPreventEntityError": true,
+        "watchGachaConfig": false,
+        "enableShopItems": false,
+        "unlockAllOpenStatesOnLogin": false,
+        "mapFogEnabled": true,
+        "artifactShop": {
+          "enabled": false,
+          "shopId": 1004,
+          "costMora": 5000,
+          "costPrimogems": 25,
+          "costItemId": 0,
+          "costItemCount": 0,
+          "buyLimit": 0,
+          "artifactLevel": 0,
+          "critWeight": 6,
+          "damageWeight": 2,
+          "highRollBias": 10
+        },
+        "staminaUsage": false,
+        "energyUsage": true,
+        "fishhookTeleport": true,
+        "trialCostumes": false,
+        "firstLoginCutscene": 1,
+        "disableCutscenes": false,
+        "newAccountIntro": {
+          "enabled": true,
+          "doSetPlayerBornDataNotify": 0,
+          "setPlayerBornDataRsp": 0,
+          "fallbackSeconds": 0
+        },
+        "questing": {
+          "enabled": true,
+          "triggerAllOnLogin": false
+        },
+        "resinOptions": {
+          "resinUsage": true,
+          "cap": 2000,
+          "rechargeTime": 1
+        },
+        "rates": {
+          "adventureExp": 1,
+          "mora": 1
+        },
+        "tower": {
+          "trialScheduleId": 0,
+          "scheduleId": 0,
+          "rotate": true,
+          "resetOnFullClear": true,
+          "rotationPool": 0,
+          "orderedScheduleIds": [
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126
+          ],
+          "skipEntranceFloors": true
+        },
+        "handbook": {
+          "enable": false,
+          "allowCommands": true,
+          "limits": {
+            "enabled": false,
+            "interval": 3,
+            "maxRequests": 10,
+            "maxEntities": 25
+          },
+          "server": {
+            "enforced": false,
+            "address": "127.0.0.1",
+            "port": 443,
+            "canChange": true
+          }
+        },
+        "birthdayMail": {
+          "enabled": true,
+          "expireDays": 7,
+          "gifts": [
+            {
+              "itemId": 202,
+              "count": 10000000
+            },
+            {
+              "itemId": 201,
+              "count": 600000
+            }
+          ]
+        },
+        "watermark": {
+          "cmdId": 0,
+          "payloadField": 0
+        }
+      },
+      "joinOptions": {
+        "welcomeMail": {
+          "title": "Welcome to AstaPS",
+          "content": "Enjoy your adventure!",
+          "items": [],
+          "sender": "AstaPS"
+        },
+        "welcomeMessage": "Welcome to AstaPS"
+      },
+      "serverAccount": {
+        "nickName": "AstaPS",
+        "signature": "Welcome to AstaPS"
+      }
+    },
+    "dispatch": {
+      "regions": [],
+      "defaultName": "AstaPS"
+    }
+  },
+  "version": 18
+}

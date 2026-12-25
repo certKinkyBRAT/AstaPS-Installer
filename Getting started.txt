@@ -1,0 +1,60 @@
+AstaPS Server 7.3 for Windows x64
+
+1. Open AstaPS Server 7.3 from the desktop or Start menu.
+   Wait for Online. Keep this window open while playing.
+2. Point a compatible 7.3 client on this PC at http://127.0.0.1:8088
+   The game and client companion are separate from this installer.
+3. In the username box, type a new local name, then &&, then a new
+   password. For example, use the format MyName&&MyLocalPassword.
+   The password box is ignored. Fill it with dummy text if required.
+   The username box displays your password. Use a unique password
+   that you do not use elsewhere. Never use official login details.
+4. The first login creates a local account. Use the same name and
+   password next time. A different name creates a different account.
+
+When you finish, log out of the game, click Stop and exit, and wait
+for the window to close. The database runs only with this server.
+
+Updates
+After the server comes online, the launcher checks public GitHub
+releases and resource changes every 30 minutes. Use Check for updates
+at any time. Download for next start prepares the update. Wait for
+Update ready, then stop and reopen the launcher. Later keeps the
+current version. Back up saves first. A release can omit local fixes.
+Updated files and backups are in the updates folder.
+
+Optional Quick Lock
+Close the game before installing or removing this fix. Setup looks for
+the game folder and offers to register Quick Lock. Leave the option
+checked to enable it. If needed, choose the folder that contains
+GenshinImpact.exe and config.toml. You can also click Quick Lock in the
+server window later. Existing manual installations are left alone.
+
+Quick Lock requires Windows client build OSRELWin7.3.0_49735282 with
+an existing compatible plugin list. The game and plugin loader are
+separate. Quick Lock only corrects the dual CRIT artifact preview.
+It does not connect the game to a server.
+
+Start the game again. Look for a fresh QuickLock73.log beside the
+game executable with "Quick Lock 7.3 enabled" to confirm it loaded.
+If the message is absent, registration alone does not prove it loaded.
+The original settings backup is config.before-quick-lock-*.toml.
+Uninstalling or using Remove Quick Lock removes the changes AstaPS
+made and keeps the backup. Keep this backup private.
+
+Your files
+The default folder is %LOCALAPPDATA%\Programs\AstaPS Server 7.3
+Back up saves, config.json, data and rewards with the server stopped.
+Uninstalling keeps these files. Reinstall to the same location to
+reuse them. Keep your entire installed folder private.
+
+If startup fails
+Close other servers using TCP 8088, UDP 22101 or TCP 27373.
+Open logs and check launcher.log, server-console.log and mongo.log.
+Use a 64-bit Windows PC with AVX support and room for game data.
+No Windows services, firewall changes or system Java are needed.
+The database is local to this PC. Other local programs or users can
+access it while it runs. Do not expose these ports to the internet.
+
+This unofficial server is for local, noncommercial use.
+See licenses, runtime/legal and mongo for bundled software notices.

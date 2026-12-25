@@ -1,0 +1,12 @@
+/build/
+/dist/
+**/target/
+*.class
+*.log
+.env
+/.idea/
+/.vscode/
+/saves/
+/logs/
+/updates/
+/quick-lock-state.toml
